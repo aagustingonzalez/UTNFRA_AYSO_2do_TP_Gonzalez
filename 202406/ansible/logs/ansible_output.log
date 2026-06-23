@@ -1,0 +1,275 @@
+2024-06-24 18:08:06,499 p=3444395 u=upszot n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2024-06-24 18:08:06,598 p=3444395 u=upszot n=ansible | PLAY [all] **********************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:06,609 p=3444395 u=upszot n=ansible | TASK [Gathering Facts] **********************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,746 p=3444395 u=upszot n=ansible | ok: [localhost]
+2024-06-24 18:08:07,775 p=3444395 u=upszot n=ansible | TASK [include_role : 2do_parcial] ***********************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,805 p=3444395 u=upszot n=ansible | TASK [2do_parcial : debug] ******************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,817 p=3444395 u=upszot n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2024-06-24 18:08:07,836 p=3444395 u=upszot n=ansible | TASK [Otra tarea] ***************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,851 p=3444395 u=upszot n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2024-06-24 18:08:07,885 p=3444395 u=upszot n=ansible | PLAY RECAP **********************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,885 p=3444395 u=upszot n=ansible | localhost                  : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-21 21:59:10,529 p=41439 u=gonzalez n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-21 21:59:10,915 p=41439 u=gonzalez n=ansible | PLAY [all] *****************************************************************************************************************************************************************
+2026-06-21 21:59:10,940 p=41439 u=gonzalez n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************
+2026-06-21 21:59:11,113 p=41439 u=gonzalez n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\ngonzalez@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-21 21:59:12,816 p=41439 u=gonzalez n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-21 21:59:12,816 p=41439 u=gonzalez n=ansible | ok: [localhost]
+2026-06-21 21:59:12,831 p=41439 u=gonzalez n=ansible | TASK [include_role : 2do_parcial] ******************************************************************************************************************************************
+2026-06-21 21:59:12,874 p=41439 u=gonzalez n=ansible | included: 2do_parcial for localhost
+2026-06-21 21:59:12,889 p=41439 u=gonzalez n=ansible | TASK [2do_parcial : debug] *************************************************************************************************************************************************
+2026-06-21 21:59:12,910 p=41439 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-21 21:59:12,924 p=41439 u=gonzalez n=ansible | TASK [2do_parcial : Crear estructura de directorios en /tmp/2do_parcial/] **************************************************************************************************
+2026-06-21 21:59:13,520 p=41439 u=gonzalez n=ansible | changed: [localhost] => (item=alumno)
+2026-06-21 21:59:13,940 p=41439 u=gonzalez n=ansible | changed: [localhost] => (item=equipo)
+2026-06-21 21:59:13,959 p=41439 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del alumno usando template] ***************************************************************************************************
+2026-06-21 21:59:15,071 p=41439 u=gonzalez n=ansible | changed: [localhost]
+2026-06-21 21:59:15,080 p=41439 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del equipo usando template] ***************************************************************************************************
+2026-06-21 21:59:15,572 p=41439 u=gonzalez n=ansible | changed: [localhost]
+2026-06-21 21:59:15,581 p=41439 u=gonzalez n=ansible | TASK [2do_parcial : Configurar sudoers sin password para el grupo 2PSupervisores] ******************************************************************************************
+2026-06-21 21:59:15,937 p=41439 u=gonzalez n=ansible | fatal: [localhost]: FAILED! => {"changed": false, "module_stderr": "sudo: a password is required\n", "module_stdout": "", "msg": "MODULE FAILURE\nSee stdout/stderr for the exact error", "rc": 1}
+2026-06-21 21:59:15,939 p=41439 u=gonzalez n=ansible | PLAY RECAP *****************************************************************************************************************************************************************
+2026-06-21 21:59:15,940 p=41439 u=gonzalez n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-21 21:59:15,940 p=41439 u=gonzalez n=ansible | localhost                  : ok=6    changed=3    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-06-21 22:00:40,884 p=41694 u=gonzalez n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-21 22:00:41,102 p=41694 u=gonzalez n=ansible | PLAY [all] *****************************************************************************************************************************************************************
+2026-06-21 22:00:41,113 p=41694 u=gonzalez n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************
+2026-06-21 22:00:42,692 p=41694 u=gonzalez n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-21 22:00:42,692 p=41694 u=gonzalez n=ansible | ok: [localhost]
+2026-06-21 22:00:42,705 p=41694 u=gonzalez n=ansible | TASK [include_role : 2do_parcial] ******************************************************************************************************************************************
+2026-06-21 22:00:42,747 p=41694 u=gonzalez n=ansible | included: 2do_parcial for localhost
+2026-06-21 22:00:42,759 p=41694 u=gonzalez n=ansible | TASK [2do_parcial : debug] *************************************************************************************************************************************************
+2026-06-21 22:00:42,781 p=41694 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-21 22:00:42,794 p=41694 u=gonzalez n=ansible | TASK [2do_parcial : Crear estructura de directorios en /tmp/2do_parcial/] **************************************************************************************************
+2026-06-21 22:00:43,277 p=41694 u=gonzalez n=ansible | changed: [localhost] => (item=alumno)
+2026-06-21 22:00:43,662 p=41694 u=gonzalez n=ansible | changed: [localhost] => (item=equipo)
+2026-06-21 22:00:43,677 p=41694 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del alumno usando template] ***************************************************************************************************
+2026-06-21 22:00:44,466 p=41694 u=gonzalez n=ansible | ok: [localhost]
+2026-06-21 22:00:44,474 p=41694 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del equipo usando template] ***************************************************************************************************
+2026-06-21 22:00:45,021 p=41694 u=gonzalez n=ansible | ok: [localhost]
+2026-06-21 22:00:45,029 p=41694 u=gonzalez n=ansible | TASK [2do_parcial : Configurar sudoers sin password para el grupo 2PSupervisores] ******************************************************************************************
+2026-06-21 22:03:02,309 p=41694 u=gonzalez n=ansible |  [ERROR]: User interrupted execution
+
+2026-06-21 22:06:06,565 p=42107 u=gonzalez n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-21 22:06:06,787 p=42107 u=gonzalez n=ansible | PLAY [all] *****************************************************************************************************************************************************************
+2026-06-21 22:06:06,798 p=42107 u=gonzalez n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************
+2026-06-21 22:06:08,398 p=42107 u=gonzalez n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-21 22:06:08,399 p=42107 u=gonzalez n=ansible | ok: [localhost]
+2026-06-21 22:06:08,408 p=42107 u=gonzalez n=ansible | TASK [include_role : 2do_parcial] ******************************************************************************************************************************************
+2026-06-21 22:06:08,440 p=42107 u=gonzalez n=ansible | included: 2do_parcial for localhost
+2026-06-21 22:06:08,452 p=42107 u=gonzalez n=ansible | TASK [2do_parcial : debug] *************************************************************************************************************************************************
+2026-06-21 22:06:08,474 p=42107 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-21 22:06:08,487 p=42107 u=gonzalez n=ansible | TASK [2do_parcial : Crear estructura de directorios en /tmp/2do_parcial/] **************************************************************************************************
+2026-06-21 22:06:09,139 p=42107 u=gonzalez n=ansible | ok: [localhost] => (item=alumno)
+2026-06-21 22:06:09,386 p=42107 u=gonzalez n=ansible | ok: [localhost] => (item=equipo)
+2026-06-21 22:06:09,396 p=42107 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del alumno usando template] ***************************************************************************************************
+2026-06-21 22:06:10,189 p=42107 u=gonzalez n=ansible | ok: [localhost]
+2026-06-21 22:06:10,197 p=42107 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del equipo usando template] ***************************************************************************************************
+2026-06-21 22:06:10,825 p=42107 u=gonzalez n=ansible | ok: [localhost]
+2026-06-21 22:06:10,833 p=42107 u=gonzalez n=ansible | TASK [2do_parcial : Configurar sudoers sin password para el grupo 2PSupervisores] ******************************************************************************************
+2026-06-21 22:06:11,501 p=42107 u=gonzalez n=ansible | changed: [localhost]
+2026-06-21 22:06:11,515 p=42107 u=gonzalez n=ansible | TASK [Otra tarea] **********************************************************************************************************************************************************
+2026-06-21 22:06:11,532 p=42107 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-21 22:06:11,534 p=42107 u=gonzalez n=ansible | PLAY RECAP *****************************************************************************************************************************************************************
+2026-06-21 22:06:11,534 p=42107 u=gonzalez n=ansible | localhost                  : ok=8    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 02:49:56,228 p=2636 u=gonzalez n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-22 02:49:56,586 p=2636 u=gonzalez n=ansible | PLAY [all] *****************************************************************************************************************************************************************
+2026-06-22 02:49:56,605 p=2636 u=gonzalez n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************
+2026-06-22 02:49:56,848 p=2636 u=gonzalez n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\ngonzalez@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-22 02:49:58,865 p=2636 u=gonzalez n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 02:49:58,866 p=2636 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 02:49:58,877 p=2636 u=gonzalez n=ansible | TASK [include_role : 2do_parcial] ******************************************************************************************************************************************
+2026-06-22 02:49:58,929 p=2636 u=gonzalez n=ansible | included: 2do_parcial for localhost
+2026-06-22 02:49:58,937 p=2636 u=gonzalez n=ansible | TASK [2do_parcial : debug] *************************************************************************************************************************************************
+2026-06-22 02:49:58,958 p=2636 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 02:49:58,968 p=2636 u=gonzalez n=ansible | TASK [2do_parcial : Crear estructura de directorios en /tmp/2do_parcial/] **************************************************************************************************
+2026-06-22 02:49:59,558 p=2636 u=gonzalez n=ansible | changed: [localhost] => (item=alumno)
+2026-06-22 02:49:59,870 p=2636 u=gonzalez n=ansible | changed: [localhost] => (item=equipo)
+2026-06-22 02:49:59,880 p=2636 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del alumno usando template] ***************************************************************************************************
+2026-06-22 02:50:00,746 p=2636 u=gonzalez n=ansible | changed: [localhost]
+2026-06-22 02:50:00,756 p=2636 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del equipo usando template] ***************************************************************************************************
+2026-06-22 02:50:01,306 p=2636 u=gonzalez n=ansible | changed: [localhost]
+2026-06-22 02:50:01,318 p=2636 u=gonzalez n=ansible | TASK [2do_parcial : Configurar sudoers sin password para el grupo 2PSupervisores] ******************************************************************************************
+2026-06-22 02:50:01,611 p=2636 u=gonzalez n=ansible | fatal: [localhost]: FAILED! => {"changed": false, "module_stderr": "sudo: a password is required\n", "module_stdout": "", "msg": "MODULE FAILURE\nSee stdout/stderr for the exact error", "rc": 1}
+2026-06-22 02:50:01,613 p=2636 u=gonzalez n=ansible | PLAY RECAP *****************************************************************************************************************************************************************
+2026-06-22 02:50:01,613 p=2636 u=gonzalez n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 02:50:01,613 p=2636 u=gonzalez n=ansible | localhost                  : ok=6    changed=3    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-06-22 02:56:20,288 p=2919 u=gonzalez n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-22 02:56:20,450 p=2919 u=gonzalez n=ansible | PLAY [all] *****************************************************************************************************************************************************************
+2026-06-22 02:56:20,459 p=2919 u=gonzalez n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************
+2026-06-22 02:56:20,794 p=2919 u=gonzalez n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\ngonzalez@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-22 02:56:22,275 p=2919 u=gonzalez n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 02:56:22,276 p=2919 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 02:56:22,285 p=2919 u=gonzalez n=ansible | TASK [include_role : 2do_parcial] ******************************************************************************************************************************************
+2026-06-22 02:56:22,314 p=2919 u=gonzalez n=ansible | included: 2do_parcial for localhost
+2026-06-22 02:56:22,322 p=2919 u=gonzalez n=ansible | TASK [2do_parcial : debug] *************************************************************************************************************************************************
+2026-06-22 02:56:22,341 p=2919 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 02:56:22,349 p=2919 u=gonzalez n=ansible | TASK [2do_parcial : Crear estructura de directorios en /tmp/2do_parcial/] **************************************************************************************************
+2026-06-22 02:56:22,874 p=2919 u=gonzalez n=ansible | changed: [localhost] => (item=alumno)
+2026-06-22 02:56:23,215 p=2919 u=gonzalez n=ansible | changed: [localhost] => (item=equipo)
+2026-06-22 02:56:23,227 p=2919 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del alumno usando template] ***************************************************************************************************
+2026-06-22 02:56:24,149 p=2919 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 02:56:24,163 p=2919 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del equipo usando template] ***************************************************************************************************
+2026-06-22 02:56:25,012 p=2919 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 02:56:25,022 p=2919 u=gonzalez n=ansible | TASK [2do_parcial : Configurar sudoers sin password para el grupo 2PSupervisores] ******************************************************************************************
+2026-06-22 02:56:25,549 p=2919 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 02:56:25,563 p=2919 u=gonzalez n=ansible | TASK [Otra tarea] **********************************************************************************************************************************************************
+2026-06-22 02:56:25,581 p=2919 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 02:56:25,583 p=2919 u=gonzalez n=ansible | PLAY RECAP *****************************************************************************************************************************************************************
+2026-06-22 02:56:25,584 p=2919 u=gonzalez n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 02:56:25,584 p=2919 u=gonzalez n=ansible | localhost                  : ok=8    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 03:02:42,209 p=3334 u=gonzalez n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-22 03:02:42,348 p=3334 u=gonzalez n=ansible | PLAY [all] *****************************************************************************************************************************************************************
+2026-06-22 03:02:42,357 p=3334 u=gonzalez n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************
+2026-06-22 03:02:42,714 p=3334 u=gonzalez n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\ngonzalez@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-22 03:02:44,231 p=3334 u=gonzalez n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 03:02:44,232 p=3334 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:02:44,241 p=3334 u=gonzalez n=ansible | TASK [include_role : 2do_parcial] ******************************************************************************************************************************************
+2026-06-22 03:02:44,271 p=3334 u=gonzalez n=ansible | included: 2do_parcial for localhost
+2026-06-22 03:02:44,280 p=3334 u=gonzalez n=ansible | TASK [2do_parcial : debug] *************************************************************************************************************************************************
+2026-06-22 03:02:44,300 p=3334 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 03:02:44,308 p=3334 u=gonzalez n=ansible | TASK [2do_parcial : Crear estructura de directorios en /tmp/2do_parcial/] **************************************************************************************************
+2026-06-22 03:02:44,817 p=3334 u=gonzalez n=ansible | ok: [localhost] => (item=alumno)
+2026-06-22 03:02:45,154 p=3334 u=gonzalez n=ansible | ok: [localhost] => (item=equipo)
+2026-06-22 03:02:45,167 p=3334 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del alumno usando template] ***************************************************************************************************
+2026-06-22 03:02:45,879 p=3334 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:02:45,891 p=3334 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del equipo usando template] ***************************************************************************************************
+2026-06-22 03:02:46,440 p=3334 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:02:46,448 p=3334 u=gonzalez n=ansible | TASK [2do_parcial : Configurar sudoers sin password para el grupo 2PSupervisores] ******************************************************************************************
+2026-06-22 03:02:46,960 p=3334 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:02:46,976 p=3334 u=gonzalez n=ansible | TASK [Otra tarea] **********************************************************************************************************************************************************
+2026-06-22 03:02:46,997 p=3334 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 03:02:47,001 p=3334 u=gonzalez n=ansible | PLAY RECAP *****************************************************************************************************************************************************************
+2026-06-22 03:02:47,001 p=3334 u=gonzalez n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 03:02:47,001 p=3334 u=gonzalez n=ansible | localhost                  : ok=8    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 03:04:25,965 p=3752 u=gonzalez n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-22 03:04:26,122 p=3752 u=gonzalez n=ansible | PLAY [all] *****************************************************************************************************************************************************************
+2026-06-22 03:04:26,131 p=3752 u=gonzalez n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************
+2026-06-22 03:04:28,045 p=3752 u=gonzalez n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 03:04:28,046 p=3752 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:04:28,579 p=3752 u=gonzalez n=ansible | [WARNING]: Platform linux on host 127.0.0.1 is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 03:04:28,589 p=3752 u=gonzalez n=ansible | ok: [127.0.0.1]
+2026-06-22 03:04:28,600 p=3752 u=gonzalez n=ansible | TASK [include_role : 2do_parcial] ******************************************************************************************************************************************
+2026-06-22 03:04:28,655 p=3752 u=gonzalez n=ansible | included: 2do_parcial for 127.0.0.1, localhost
+2026-06-22 03:04:28,666 p=3752 u=gonzalez n=ansible | TASK [2do_parcial : debug] *************************************************************************************************************************************************
+2026-06-22 03:04:28,694 p=3752 u=gonzalez n=ansible | ok: [127.0.0.1] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 03:04:28,706 p=3752 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 03:04:28,717 p=3752 u=gonzalez n=ansible | TASK [2do_parcial : Crear estructura de directorios en /tmp/2do_parcial/] **************************************************************************************************
+2026-06-22 03:04:29,345 p=3752 u=gonzalez n=ansible | ok: [localhost] => (item=alumno)
+2026-06-22 03:04:29,437 p=3752 u=gonzalez n=ansible | ok: [127.0.0.1] => (item=alumno)
+2026-06-22 03:04:29,880 p=3752 u=gonzalez n=ansible | ok: [localhost] => (item=equipo)
+2026-06-22 03:04:29,936 p=3752 u=gonzalez n=ansible | ok: [127.0.0.1] => (item=equipo)
+2026-06-22 03:04:29,948 p=3752 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del alumno usando template] ***************************************************************************************************
+2026-06-22 03:04:30,785 p=3752 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:04:31,133 p=3752 u=gonzalez n=ansible | ok: [127.0.0.1]
+2026-06-22 03:04:31,143 p=3752 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del equipo usando template] ***************************************************************************************************
+2026-06-22 03:04:31,960 p=3752 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:04:32,258 p=3752 u=gonzalez n=ansible | ok: [127.0.0.1]
+2026-06-22 03:04:32,268 p=3752 u=gonzalez n=ansible | TASK [2do_parcial : Configurar sudoers sin password para el grupo 2PSupervisores] ******************************************************************************************
+2026-06-22 03:04:32,843 p=3752 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:04:33,069 p=3752 u=gonzalez n=ansible | ok: [127.0.0.1]
+2026-06-22 03:04:33,100 p=3752 u=gonzalez n=ansible | TASK [Otra tarea] **********************************************************************************************************************************************************
+2026-06-22 03:04:33,127 p=3752 u=gonzalez n=ansible | ok: [127.0.0.1] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 03:04:33,143 p=3752 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 03:04:33,145 p=3752 u=gonzalez n=ansible | PLAY RECAP *****************************************************************************************************************************************************************
+2026-06-22 03:04:33,146 p=3752 u=gonzalez n=ansible | 127.0.0.1                  : ok=8    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 03:04:33,147 p=3752 u=gonzalez n=ansible | localhost                  : ok=8    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 03:21:35,404 p=4452 u=gonzalez n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-22 03:21:35,556 p=4452 u=gonzalez n=ansible | PLAY [all] *****************************************************************************************************************************************************************
+2026-06-22 03:21:35,565 p=4452 u=gonzalez n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************
+2026-06-22 03:21:37,445 p=4452 u=gonzalez n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 03:21:37,455 p=4452 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:21:39,459 p=4452 u=gonzalez n=ansible | [WARNING]: Platform linux on host 127.0.0.1 is using the discovered Python interpreter at /usr/bin/python3.10, but future installation of another Python interpreter could
+change the meaning of that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 03:21:39,460 p=4452 u=gonzalez n=ansible | ok: [127.0.0.1]
+2026-06-22 03:21:39,470 p=4452 u=gonzalez n=ansible | TASK [include_role : 2do_parcial] ******************************************************************************************************************************************
+2026-06-22 03:21:39,529 p=4452 u=gonzalez n=ansible | included: 2do_parcial for 127.0.0.1, localhost
+2026-06-22 03:21:39,540 p=4452 u=gonzalez n=ansible | TASK [2do_parcial : debug] *************************************************************************************************************************************************
+2026-06-22 03:21:39,564 p=4452 u=gonzalez n=ansible | ok: [127.0.0.1] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 03:21:39,574 p=4452 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 03:21:39,586 p=4452 u=gonzalez n=ansible | TASK [2do_parcial : Crear estructura de directorios en /tmp/2do_parcial/] **************************************************************************************************
+2026-06-22 03:21:40,058 p=4452 u=gonzalez n=ansible | ok: [localhost] => (item=alumno)
+2026-06-22 03:21:40,342 p=4452 u=gonzalez n=ansible | ok: [127.0.0.1] => (item=alumno)
+2026-06-22 03:21:40,382 p=4452 u=gonzalez n=ansible | ok: [localhost] => (item=equipo)
+2026-06-22 03:21:40,737 p=4452 u=gonzalez n=ansible | ok: [127.0.0.1] => (item=equipo)
+2026-06-22 03:21:40,751 p=4452 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del alumno usando template] ***************************************************************************************************
+2026-06-22 03:21:41,604 p=4452 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:21:41,899 p=4452 u=gonzalez n=ansible | ok: [127.0.0.1]
+2026-06-22 03:21:41,907 p=4452 u=gonzalez n=ansible | TASK [2do_parcial : Generar archivo de datos del equipo usando template] ***************************************************************************************************
+2026-06-22 03:21:42,539 p=4452 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:21:42,855 p=4452 u=gonzalez n=ansible | ok: [127.0.0.1]
+2026-06-22 03:21:42,867 p=4452 u=gonzalez n=ansible | TASK [2do_parcial : Configurar sudoers sin password para el grupo 2PSupervisores] ******************************************************************************************
+2026-06-22 03:21:43,407 p=4452 u=gonzalez n=ansible | ok: [localhost]
+2026-06-22 03:21:43,628 p=4452 u=gonzalez n=ansible | ok: [127.0.0.1]
+2026-06-22 03:21:43,651 p=4452 u=gonzalez n=ansible | TASK [Otra tarea] **********************************************************************************************************************************************************
+2026-06-22 03:21:43,684 p=4452 u=gonzalez n=ansible | ok: [127.0.0.1] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 03:21:43,697 p=4452 u=gonzalez n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 03:21:43,700 p=4452 u=gonzalez n=ansible | PLAY RECAP *****************************************************************************************************************************************************************
+2026-06-22 03:21:43,701 p=4452 u=gonzalez n=ansible | 127.0.0.1                  : ok=8    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 03:21:43,701 p=4452 u=gonzalez n=ansible | localhost                  : ok=8    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
