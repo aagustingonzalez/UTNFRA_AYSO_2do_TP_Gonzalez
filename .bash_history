@@ -307,3 +307,5 @@ git remote -v
 cd ~
 mkdir UTNFRA_AYSO_2do_TP_Gonzalez
 history -a
+sudo useradd -m -s /bin/bash -G sudo gonzalez
+sudo passwd gonzalez
